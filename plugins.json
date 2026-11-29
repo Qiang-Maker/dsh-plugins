@@ -1,0 +1,242 @@
+{
+  "name": "dsh-ui-plugins",
+  "version": "0.1.0",
+  "updatedAt": "2026-11-29",
+  "baseline": {
+    "dsh": "0.2.2-rc.5",
+    "profile": "desktop"
+  },
+  "categories": [
+    { "id": "annotate", "title": "引用与批注" },
+    { "id": "edit", "title": "编辑与回溯" },
+    { "id": "flow", "title": "会话流转" },
+    { "id": "compose", "title": "输入与发送" },
+    { "id": "layout", "title": "布局与分屏" },
+    { "id": "notify", "title": "通知与状态" }
+  ],
+  "plugins": [
+    {
+      "id": "dsh-client-ui-quote",
+      "category": "annotate",
+      "version": "0.14.4",
+      "description": "划词浮层「评论 / 添加到对话 / 侧边对话」，发出带编号注解块，发完可跳回原文改；右栏引用清单",
+      "source": "https://github.com/BangBang-03/dsh-client-ui-quote",
+      "install": "dsh-client-ui-quote",
+      "update": "dsh plugin --profile desktop add dsh-client-ui-quote"
+    },
+    {
+      "id": "@fanfan4589/dsh-annotation",
+      "category": "annotate",
+      "version": "2.6.1",
+      "description": "评论框落在选区旁，一步成稿；支持聊天、文档、PDF、HTML 预览",
+      "source": "https://github.com/feifandiv/dsh-annotation",
+      "install": "@fanfan4589/dsh-annotation",
+      "update": "dsh plugin --profile desktop add @fanfan4589/dsh-annotation"
+    },
+    {
+      "id": "dsh-quote-annotate-pro",
+      "category": "annotate",
+      "version": "0.5.5",
+      "description": "编号引用块 + 跳回原文；额外支持 docx/PDF/Markdown/Excel 选区与语音输入",
+      "source": "https://github.com/zhao-guang-ai/dsh-quote-annotate-pro",
+      "install": "dsh-quote-annotate-pro",
+      "update": "dsh plugin --profile desktop add dsh-quote-annotate-pro"
+    },
+    {
+      "id": "dsh-select-quote",
+      "category": "annotate",
+      "version": "0.4.12",
+      "description": "划词批注 + 就地翻译 + 侧栏追问 + 用默认浏览器开链接",
+      "source": "https://github.com/latte03/dsh-select-quote",
+      "install": "dsh-select-quote",
+      "update": "dsh plugin --profile desktop add dsh-select-quote"
+    },
+    {
+      "id": "@rs-dsh/dsh-quote",
+      "category": "annotate",
+      "version": "0.3.4",
+      "description": "极简：选中 → 写备注（可空）→ chip 攒在输入框上方，一次发；与自带「引用文本」并排共存",
+      "source": "https://github.com/romany-saad/dsh-plugins",
+      "install": "@rs-dsh/dsh-quote",
+      "update": "dsh plugin --profile desktop add @rs-dsh/dsh-quote"
+    },
+    {
+      "id": "dsh-quote-reply",
+      "category": "annotate",
+      "version": "1.0.2",
+      "description": "Claude Code 式：选中后在弹窗里直接写回复，堆成块随消息一起发",
+      "source": "https://github.com/gf691271/dsh-quote-reply",
+      "install": "dsh-quote-reply",
+      "update": "dsh plugin --profile desktop add dsh-quote-reply"
+    },
+    {
+      "id": "dsh-annotation-rewind-scroll",
+      "category": "annotate",
+      "version": "0.3.0",
+      "description": "批注 + ↑/↓ 翻历史提问并就地编辑重跑",
+      "source": "https://github.com/liuming-dev/dsh-plugins",
+      "install": "dsh-annotation-rewind-scroll",
+      "update": "dsh plugin --profile desktop add dsh-annotation-rewind-scroll"
+    },
+    {
+      "id": "dsh-annotation",
+      "category": "annotate",
+      "version": "0.1.11",
+      "description": "划词打注释，输入框内以胶囊聚合，多条一起发",
+      "source": "https://github.com/zengxiaolou/dsh-annotation",
+      "install": "dsh-annotation",
+      "update": "dsh plugin --profile desktop add dsh-annotation"
+    },
+    {
+      "id": "dsh-rewind-plugin",
+      "category": "edit",
+      "version": "0.25.0",
+      "description": "消息下方 ↶ 原地回退到任意更早的提问，可选一并还原工作区文件；/rewind、/undo",
+      "source": "https://github.com/SiriLee/dsh-rewind",
+      "install": "dsh-rewind-plugin",
+      "update": "dsh plugin --profile desktop add dsh-rewind-plugin"
+    },
+    {
+      "id": "dsh-plugin-message-edit",
+      "category": "edit",
+      "version": "1.6.5",
+      "description": "编辑用户消息并分叉，‹n/m› 版本计数、版本树与重试",
+      "source": "https://github.com/SpookySandwich/dsh-plugin-message-edit",
+      "install": "dsh-plugin-message-edit",
+      "update": "dsh plugin --profile desktop add dsh-plugin-message-edit"
+    },
+    {
+      "id": "dsh-message-rewind",
+      "category": "edit",
+      "version": "1.4.1",
+      "description": "编辑/回滚到任意轮，可连文件一起还原",
+      "source": "https://github.com/xCube007/dsh-message-rewind",
+      "install": "dsh-message-rewind",
+      "update": "dsh plugin --profile desktop add dsh-message-rewind"
+    },
+    {
+      "id": "dsh-edit-message",
+      "category": "edit",
+      "version": "0.2.0",
+      "description": "悬停自己的消息出铅笔，流式生成中也能打断重发",
+      "source": "https://github.com/2648782102/dsh-edit-message",
+      "install": "dsh-edit-message",
+      "update": "dsh plugin --profile desktop add dsh-edit-message"
+    },
+    {
+      "id": "dsh-edit-rerun",
+      "category": "edit",
+      "version": "1.0.0",
+      "description": "输入框旁挑一条历史提问，只预填草稿不代发，原会话零改动",
+      "source": "https://github.com/jinchenwu1220/dsh-edit-rerun",
+      "install": "dsh-edit-rerun",
+      "update": "dsh plugin --profile desktop add dsh-edit-rerun"
+    },
+    {
+      "id": "dsh-drag-graft",
+      "category": "flow",
+      "version": "2.2.1",
+      "description": "侧栏会话行/工作区行拖进对话区，变成输入框里的原生引用 chip",
+      "source": "https://github.com/yoyococo1234/dsh-drag-graft",
+      "install": "dsh-drag-graft",
+      "update": "dsh plugin --profile desktop add dsh-drag-graft"
+    },
+    {
+      "id": "dsh-sidenote",
+      "category": "flow",
+      "version": "0.8.9",
+      "description": "划选批注 + 右栏侧聊，结论可带回主线",
+      "source": "https://github.com/g-yixuan/dsh-sidenote",
+      "install": "dsh-sidenote",
+      "update": "dsh plugin --profile desktop add dsh-sidenote"
+    },
+    {
+      "id": "dsh-ask-from-text",
+      "category": "flow",
+      "version": "0.1.27",
+      "description": "划词 → 浮窗追问 → 舞台/分支树",
+      "source": "https://github.com/gbn0219/dsh-ask-from-text",
+      "install": "dsh-ask-from-text",
+      "update": "dsh plugin --profile desktop add dsh-ask-from-text"
+    },
+    {
+      "id": "dsh-talk-map",
+      "category": "flow",
+      "version": "0.8.26",
+      "description": "白板式会话地图：卡片拖拽排布、连线 fork、空间记忆",
+      "source": "https://github.com/Da0Mine/dsh-talk-map",
+      "install": "dsh-talk-map",
+      "update": "dsh plugin --profile desktop add dsh-talk-map"
+    },
+    {
+      "id": "@wenaixi/dsh-prompt-history",
+      "category": "compose",
+      "version": "2.8.3",
+      "description": "↑ 历史、Ctrl+R、双 Esc 召回、划词引用、右键粘贴",
+      "source": "https://github.com/Wenaixi/dsh-prompt-history",
+      "install": "@wenaixi/dsh-prompt-history",
+      "update": "dsh plugin --profile desktop add @wenaixi/dsh-prompt-history"
+    },
+    {
+      "id": "dsh-composer-history",
+      "category": "compose",
+      "version": "0.8.19",
+      "description": "终端式输入历史 + Ctrl+R + 片段与模板",
+      "source": "https://github.com/PerryLink/dsh-composer-history",
+      "install": "dsh-composer-history",
+      "update": "dsh plugin --profile desktop add dsh-composer-history"
+    },
+    {
+      "id": "@qzsy/dsh-command-palette",
+      "category": "compose",
+      "version": "1.6.0",
+      "description": "Command+K：会话 / 工作区 / 文件 / 动作，支持拼音搜索",
+      "source": "https://codeup.aliyun.com/qzsy/dshmarket/deepseek-harness-market",
+      "install": "@qzsy/dsh-command-palette",
+      "update": "从原仓库取新版重装（无 npm 公开源）",
+      "note": "无 GitHub 镜像，来源需自行评估"
+    },
+    {
+      "id": "dsh-multiview",
+      "category": "layout",
+      "version": "0.1.101",
+      "description": "2–4 个真会话分屏，键盘切换布局、布局可命名",
+      "source": "https://github.com/Awenforever/dsh-multiview",
+      "install": "dsh-multiview",
+      "update": "dsh plugin --profile desktop add dsh-multiview"
+    },
+    {
+      "id": "@polunzh/dsh-pin",
+      "category": "layout",
+      "version": "1.5.4",
+      "description": "侧栏行拖拽排序 + 置顶 + 布局保存",
+      "source": "https://github.com/polunzh/dsh-pin",
+      "install": "@polunzh/dsh-pin",
+      "update": "dsh plugin --profile desktop add @polunzh/dsh-pin"
+    },
+    {
+      "id": "dsh-notify-me",
+      "category": "notify",
+      "version": "1.28.3",
+      "description": "完成/审批/提问系统通知（审批带同意/拒绝按钮）、任务栏数字角标、点击回到会话",
+      "source": "https://github.com/chromoany/dsh-notify-me",
+      "install": "dsh-notify-me",
+      "update": "dsh plugin --profile desktop add dsh-notify-me"
+    },
+    {
+      "id": "dsh-session-status-hub",
+      "category": "notify",
+      "version": "0.6.0",
+      "description": "会话状态中心：运行中/待回答/待查看/报错汇总，任务栏彩色点标记",
+      "source": "https://github.com/railgun20001/dsh-session-status-hub",
+      "install": "dsh-session-status-hub",
+      "update": "dsh plugin --profile desktop add dsh-session-status-hub"
+    }
+  ],
+  "conflicts": [
+    { "slot": "划词批注", "members": ["dsh-client-ui-quote", "@fanfan4589/dsh-annotation", "dsh-quote-annotate-pro", "dsh-select-quote", "@rs-dsh/dsh-quote"] },
+    { "slot": "消息编辑", "members": ["dsh-plugin-message-edit", "dsh-message-rewind", "dsh-edit-message", "dsh-edit-rerun"] },
+    { "slot": "通知角标", "members": ["dsh-notify-me", "dsh-session-status-hub"] },
+    { "slot": "输入历史", "members": ["@wenaixi/dsh-prompt-history", "dsh-composer-history"] }
+  ]
+}
