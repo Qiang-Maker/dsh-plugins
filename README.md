@@ -1,8 +1,10 @@
-# 🎨 DSH UI Plugins
+# 🧩 DSH Plugins
 
-> DeepSeek Harness（DSH）**界面与交互层**插件精选目录：只收「用起来更顺手」的那一类——引用批注、消息编辑、会话拖拽、输入增强、分屏布局、通知角标。
+> 我自己在用的 DeepSeek Harness（DSH）插件合集。
 >
-> 不收录记忆、上下文、模型、计费这类功能插件（那些留在 [dsh-plugin-collection](https://github.com/daha1216/dsh-plugin-collection)）。
+> 好用的直接收录（指向作者原仓库）；差点意思的我改过再用；找不到的就自己写。改过和自研的代码放在 [`plugins/`](plugins/)。
+>
+> 目前以界面交互为主（引用批注、编辑回溯、会话拖拽、输入增强、布局分屏、通知角标），以后会往里加功能类。
 
 [![Catalog](https://img.shields.io/badge/catalog-v0.1.0-blue)](plugins.json)
 [![Plugins](https://img.shields.io/badge/plugins-24%20curated-brightgreen)](plugins.json)
@@ -15,7 +17,7 @@
 
 ## 目录
 
-六类，共 24 个：
+现有 **24 条原样收录**（别人的插件，我只给索引），按六类划分：
 
 - [✍️ 引用与批注](#️-引用与批注)
 - [↩️ 编辑与回溯](#️-编辑与回溯)
@@ -77,6 +79,18 @@
 |---|---:|---|---|
 | `dsh-notify-me` | 1.28.3 | 完成 / 审批 / 提问弹系统通知（审批带「同意/拒绝」按钮），任务栏数字角标，点击回到对应会话 | [chromoany/dsh-notify-me](https://github.com/chromoany/dsh-notify-me) |
 | `dsh-session-status-hub` | 0.6.0 | 会话状态中心：运行中 / 待回答 / 待查看 / 报错汇总，任务栏彩色点标记 | [railgun20001/dsh-session-status-hub](https://github.com/railgun20001/dsh-session-status-hub) |
+
+---
+
+## 🔧 我改过的 / 自己写的
+
+代码在 [`plugins/`](plugins/)，可以直接被 DSH 当本地插件装。表里用 🔧 标改造、✍️ 标自研。
+
+| 插件 | 基于谁 | 改了什么 | 状态 |
+|---|---|---|---|
+| _（待填）_ | — | — | 计划中 |
+
+改造版要保留上游 LICENSE，写一份 `NOTICE.md` 说明上游地址和我改了什么，省得以后升级时找不到差异。
 
 ---
 
@@ -171,9 +185,9 @@ dsh plugin --profile desktop add dsh-rewind-plugin
 
 ## 维护
 
-- 单一数据源：[`plugins.json`](plugins.json)，README 表格与它保持一一对应；
-- 新增条目要求：能用、近 30 天有更新、与已有条目不重复；
-- 每个插件都指向作者原仓库，本仓库不托管任何插件代码。
+- 单一数据源：[`plugins.json`](plugins.json)，README 表格跟它对齐；
+- 收录标准：我自己在用、能装上、近 30 天有更新；同类只留一个；
+- 别人的插件只放索引和安装命令，代码不搬；我改过和自研的在 [`plugins/`](plugins/)。
 
 ## 免责
 

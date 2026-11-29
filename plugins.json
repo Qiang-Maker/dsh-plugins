@@ -6,6 +6,12 @@
     "dsh": "0.2.2-rc.5",
     "profile": "desktop"
   },
+  "kinds": {
+    "upstream": "原样收录：指向作者原仓库，不改代码",
+    "fork": "改造收录：在别人基础上改，代码在 plugins/fork-*",
+    "original": "自研：代码在 plugins/*"
+  },
+  "mine": [],
   "categories": [
     { "id": "annotate", "title": "引用与批注" },
     { "id": "edit", "title": "编辑与回溯" },
